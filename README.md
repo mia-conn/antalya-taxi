@@ -13,7 +13,7 @@ This project provides a simple way for travelers to pre‑book safe and reliable
 
 ## Live Website
 
-- Website: https://antalya-taxi.com/  <!-- change or remove if different -->
+- Website: https://antalyataxi.pages.dev
 
 ## Tech Stack
 
